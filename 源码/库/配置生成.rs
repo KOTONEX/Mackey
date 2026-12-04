@@ -1204,7 +1204,15 @@ mod 测试 {
             p.已占用.extend(accels.iter().filter_map(|a| 解析加速键(a)));
         }
         let g = 编译配置(&c, &json!({}), &p).unwrap();
-        assert_eq!(g.迁移计划.len(), 7);
+        assert_eq!(g.迁移计划.len(), 6);
+        assert!(g.迁移计划.iter().all(|r| r.键名 != "switch-input-source"));
+        assert!(
+            g.配置["keymap"]
+                .as_array()
+                .unwrap()
+                .iter()
+                .all(|档| 档["remap"].get("SUPER-SPACE").is_none())
+        );
         assert!(
             g.迁移计划
                 .iter()

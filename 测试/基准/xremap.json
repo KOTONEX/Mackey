@@ -168,7 +168,6 @@
         "S-SUPER-EQUAL": "C-S-EQUAL",
         "SUPER-MINUS": "C-MINUS",
         "SUPER-0": "C-0",
-        "SUPER-SPACE": "SUPER_L",
         "S-SUPER-3": "PRINT",
         "S-SUPER-4": "S-PRINT",
         "S-SUPER-5": "A-PRINT",
