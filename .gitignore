@@ -12,12 +12,8 @@ builddir/
 *~
 *.swp
 .idea/
-.vscode/*
-!.vscode/extensions.json
-!.vscode/settings.json
-
-.kilo/worktrees/
-.kilo/agent-manager.json
+.vscode/
+.kilo/
 
 __pycache__/
 *.py[cod]

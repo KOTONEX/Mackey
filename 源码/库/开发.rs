@@ -110,8 +110,6 @@ pub fn 检查() -> Result<()> {
     for 文件 in [
         "配置/行为清单.json",
         "扩展/mackey-focus@kotonex/metadata.json",
-        ".vscode/extensions.json",
-        ".vscode/settings.json",
     ] {
         let 内容 = std::fs::read(根.join(文件))?;
         serde_json::from_slice::<serde_json::Value>(&内容)
